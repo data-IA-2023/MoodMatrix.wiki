@@ -1,4 +1,4 @@
-Bienvenue sur le wiki de MoodMatrix!
+Bienvenue sur le wiki de MoodMatrix !
 
 Voici la liste des modules du projet :
 
