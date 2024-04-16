@@ -17,7 +17,7 @@ Cette fonction prend un texte en entrée, le traduit en anglais, puis analyse so
 
 Args: text (str): Le texte à analyser.
 
-Returns: dict: Un dictionnaire contenant le texte d'origine, sa traduction en anglais, l'émotion détectée, la langue d'origine et une émoticône correspondant à l'émotion détectée.un exemple: {'text': "c'est incroiyable.", 'traduction': "it's incredible.", 'emotion': 'admiration', 'langue': 'fr', 'emoticon': '😍'}
+Returns: dict: Un dictionnaire contenant le texte d'origine, sa traduction en anglais, l'émotion détectée, la langue d'origine et une émoticône correspondant à l'émotion détectée. un exemple: {'text': "c'est incroiyable.", 'traduction': "it's incredible.", 'emotion': 'admiration', 'langue': 'fr', 'emoticon': '😍'}
 ```python
 def sentiment_to_emoticon(sentiment):
 ```
