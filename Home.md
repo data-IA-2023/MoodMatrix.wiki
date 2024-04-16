@@ -5,8 +5,7 @@
  - [Sentiment_analysis](https://github.com/data-IA-2023/MoodMatrix/wiki/Sentiment_analysis)
  - ...
 
-## Base de donnée :
-
+<h2 align="center">Base de donnée :<h2>
 <p align="center">
   <img src="https://github.com/data-IA-2023/MoodMatrix/assets/152515857/b8cdf7bc-1f3e-45fb-a4a2-c827d2071255" alt="DB">
 </p>
