@@ -1,4 +1,4 @@
-# Sentiment_analysis
+# Liste des fonctions du module Sentiment_analysis :
 
 ```python
 def translate_to_en(text=''):
