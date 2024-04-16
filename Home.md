@@ -7,4 +7,6 @@
 
 ## Base de donnée :
 
-![image](https://github.com/data-IA-2023/MoodMatrix/assets/152515857/b8cdf7bc-1f3e-45fb-a4a2-c827d2071255)
+<p align="center">
+  <img src="https://github.com/data-IA-2023/MoodMatrix/assets/152515857/b8cdf7bc-1f3e-45fb-a4a2-c827d2071255" alt="DB" width="200" height="200">
+</p>
