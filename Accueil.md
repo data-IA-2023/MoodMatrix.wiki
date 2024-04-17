@@ -4,6 +4,7 @@
 
  - [Sentiment_analysis](https://github.com/data-IA-2023/MoodMatrix/wiki/Sentiment_analysis)
  - [DB](https://github.com/data-IA-2023/MoodMatrix/wiki/DB)
+ - [Text_generator](https://github.com/data-IA-2023/MoodMatrix/wiki/Text_generator)
  - ...
 
 ## Base de donnée sqlite :
