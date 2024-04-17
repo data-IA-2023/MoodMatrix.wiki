@@ -9,6 +9,7 @@ Pour plus d'information sur les environments python consultez [Python venv](http
 
 ## Voici la liste des modules du projet :
 
+ - [main](https://github.com/data-IA-2023/MoodMatrix/wiki/main) (principal)
  - [Sentiment_analysis](https://github.com/data-IA-2023/MoodMatrix/wiki/Sentiment_analysis)
  - [DB](https://github.com/data-IA-2023/MoodMatrix/wiki/DB)
  - [Text_generator](https://github.com/data-IA-2023/MoodMatrix/wiki/Text_generator)
