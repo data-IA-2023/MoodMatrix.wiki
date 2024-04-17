@@ -2,27 +2,27 @@
 ```python
 def connectBd():
 ```
-fonction qui se connecte à la base de données via le module ORM
+Fonction qui se connecte à la base de données via le module ORM
 
-arg : none
+Args : none
 
-return : dict avec élément de connection et session sqlalchimy ou une erreur
+Returns : dict avec élément de connexion et session sqlAlchemy ou une erreur
 ```python
 def set_bd(dict_new_data, session):
 ```
-arg : dict_new_data = { texte : "", sentiment : "", resultat : "", feedBack : "", "idConversation" : "", "dateHistorique" : "", statusAnalys : "", codeErrorAnalys : "", statusChatBot : "", codeErrorChatBot : "", statusResult : "", codeErrorResult : "" }
+Args : dict_new_data = { texte : "", sentiment : "", resultat : "", feedBack : "", "idConversation" : "", "dateHistorique" : "", statusAnalys : "", codeErrorAnalys : "", statusChatBot : "", codeErrorChatBot : "", statusResult : "", codeErrorResult : "" }
 
-return : None
+Returns : None
 ```python
 def get_bd_monitoring(session, engine):
 ```
 
-arg : la session et la connextion pour la BDD
+Args : la session et la connexion pour la BDD
 
-return : un dataframe des données de la BDD
+Returns : un dataframe des données de la BDD
 ```python
 def get_bd_historique(value, session, engine):
 ```
-arg : la session et la connextion pour la BDD
+Args : la session et la connexion pour la BDD
 
-return : un dataframe des données de la BDD
+Returns : un dataframe des données de la BDD
