@@ -14,7 +14,7 @@ Pour plus d'information sur les environments python consultez [Python venv](http
  - [Text_generator](https://github.com/data-IA-2023/MoodMatrix/wiki/Text_generator)
  - ...
 
-## Autres modules
+## Autres modules :
 Les autres modules python en dépendance des modules ci-dessus sont dans le fichier ```requirements.txt```.
 
 ## Base de donnée sqlite :
