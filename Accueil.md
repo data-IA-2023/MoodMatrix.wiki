@@ -3,7 +3,9 @@
 ## Environement :
 Ce projet à été conçu sous un environement python 3.12, il est donc recommendé d'utiliser cette version pour créer son environement.
 
-Pour plus d'information sur les environment python consultez [Python venv](https://docs.python.org/3/library/venv.html).
+De plus, les noms des dépendances nécessaires au projet se trouvent dans ```requirements.txt```, il ne faut pas oublier de les installer dans l'environement.
+
+Pour plus d'information sur les environments python consultez [Python venv](https://docs.python.org/3/library/venv.html).
 
 ## Voici la liste des modules du projet :
 
