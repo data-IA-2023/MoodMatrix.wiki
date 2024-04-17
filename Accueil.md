@@ -1,11 +1,19 @@
 # Bienvenue sur le wiki de MoodMatrix !
 
+## Environement :
+Ce projet à été conçu sous un environement python 3.12, il est donc recommendé d'utiliser cette version pour créer son environement.
+
+Pour plus d'information sur les environment python consultez [Python venv](https://docs.python.org/3/library/venv.html).
+
 ## Voici la liste des modules du projet :
 
  - [Sentiment_analysis](https://github.com/data-IA-2023/MoodMatrix/wiki/Sentiment_analysis)
  - [DB](https://github.com/data-IA-2023/MoodMatrix/wiki/DB)
  - [Text_generator](https://github.com/data-IA-2023/MoodMatrix/wiki/Text_generator)
  - ...
+
+## Autres modules
+Les autres modules python en dépendance des modules ci-dessus sont dans le fichier ```requirements.txt```.
 
 ## Base de donnée sqlite :
 <p align="center">schéma de la base de donnée :<br><br>
