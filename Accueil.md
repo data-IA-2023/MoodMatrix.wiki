@@ -7,8 +7,10 @@ De plus, les noms des dépendances nécessaires au projet se trouvent dans ```re
 
 Pour plus d'information sur les environments python consultez [Python venv](https://docs.python.org/3/library/venv.html).
 
+## Utilisation :
 Pour démarrer l'application, executez ```testing.py``` dans l'environement python créé.
 
+La page de monitoring est accessible à l'adresse ```http://localhost:5000/monitoring```.
 ## Voici la liste des modules du projet :
 
  - [main](https://github.com/data-IA-2023/MoodMatrix/wiki/main) (principal)
