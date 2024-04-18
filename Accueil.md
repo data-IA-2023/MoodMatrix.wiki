@@ -7,7 +7,7 @@ De plus, les noms des dépendances nécessaires au projet se trouvent dans ```re
 
 Pour plus d'information sur les environments python consultez [Python venv](https://docs.python.org/3/library/venv.html).
 
-Pour démarrer l'application executez ```testing.py``` dans l'environement python créé.
+Pour démarrer l'application, executez ```testing.py``` dans l'environement python créé.
 
 ## Voici la liste des modules du projet :
 
