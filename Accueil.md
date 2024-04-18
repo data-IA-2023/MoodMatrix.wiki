@@ -1,5 +1,7 @@
 # Bienvenue sur le wiki de MoodMatrix !
 
+Le compte rendu de la veille technologique est disponible [ici](https://github.com/data-IA-2023/MoodMatrix/blob/main/ressource/MoodMatrix_doccumentation%E2%81%84veille.pdf).
+
 ## Environement :
 Ce projet à été conçu sous un environement python 3.12, il est donc recommendé d'utiliser cette version pour créer son environement.
 
